@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medina Detailing | Luxury Mobile Car Care Moreno Valley</title>
+  <meta name="description" content="Medina Detailing is a premium mobile car detailing service based in Moreno Valley serving Riverside, Inland Empire, and surrounding areas. Owned by Cesar & Diego." />
+  <meta name="keywords" content="mobile detailing Moreno Valley, car wash Riverside, luxury detailing Inland Empire, supercar detailing California, Medina Detailing" />
+
+  <!-- LOCAL SEO (GOOGLE BUSINESS STYLE DATA) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDetailing",
+    "name": "Medina Detailing",
+    "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f8f4a",
+    "description": "Premium mobile car detailing service for supercars and daily drivers.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Moreno Valley",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      "Moreno Valley",
+      "Riverside",
+      "Perris",
+      "Corona",
+      "San Bernardino",
+      "Inland Empire"
+    ],
+    "telephone": "+1-555-555-5555",
+    "founders": [
+      {"@type": "Person", "name": "Cesar"},
+      {"@type": "Person", "name": "Diego"}
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .intro-car { position: fixed; inset: 0; z-index: 50; pointer-events: none; display: flex; align-items: center; justify-content: center; background: black; animation: introFade 2.2s ease forwards; }
+    .intro-car::before { content: ""; width: 420px; height: 220px; background-image: url('https://images.unsplash.com/photo-1617531653332-bd46c24f8f4a?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; filter: blur(10px); transform: translateX(-140%); animation: driveAcross 1.8s ease-out forwards; border-radius: 16px; }
+    @keyframes driveAcross { 0% { transform: translateX(-140%) scale(1.1); filter: blur(12px); opacity: 0; } 20% { opacity: 1; } 70% { filter: blur(2px); } 100% { transform: translateX(140%) scale(1); filter: blur(12px); opacity: 0; } }
+    @keyframes introFade { 0% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+    .reveal { animation: revealUp 1.2s ease forwards; opacity: 0; transform: translateY(20px); }
+    @keyframes revealUp { to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+
+<body class="text-white font-sans bg-black overflow-x-hidden">
+
+  <div class="intro-car"></div>
+
+  <div class="fixed inset-0 -z-10">
+    <img class="slide w-full h-full object-cover absolute inset-0 opacity-0 transition-opacity duration-1000" src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=2000&q=80" />
+    <img class="slide w-full h-full object-cover absolute inset-0 opacity-0 transition-opacity duration-1000" src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=2000&q=80" />
+    <img class="slide w-full h-full object-cover absolute inset-0 opacity-0 transition-opacity duration-1000" src="https://images.unsplash.com/photo-1605559424843-9e4c2b3a8a1d?auto=format&fit=crop&w=2000&q=80" />
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black"></div>
+  </div>
+
+  <header class="flex justify-between items-center p-6 backdrop-blur-md bg-black/30 border-b border-white/10">
+    <h1 class="text-xl font-bold tracking-widest">MEDINA DETAILING</h1>
+    <nav class="space-x-6 text-sm text-gray-300">
+      <a href="#services" class="hover:text-cyan-400">Services</a>
+      <a href="#gallery" class="hover:text-cyan-400">Gallery</a>
+      <a href="#book" class="hover:text-cyan-400">Book</a>
+      <a href="#map" class="hover:text-cyan-400">Service Area</a>
+      <a href="#contact" class="hover:text-cyan-400">Contact</a>
+    </nav>
+  </header>
+
+  <section class="text-center py-28 px-6">
+    <h2 class="text-6xl font-extrabold reveal">LUXURY DETAILING</h2>
+    <p class="text-gray-300 max-w-xl mx-auto mt-4 reveal">Mobile detailing for supercars, luxury vehicles, and daily drivers in Moreno Valley & Inland Empire.</p>
+    <div class="mt-6 text-gray-300 reveal">Owned by <span class="text-cyan-400">Cesar</span> & <span class="text-cyan-400">Diego</span></div>
+  </section>
+
+  <section id="services" class="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+    <div class="bg-white/5 border border-white/10 p-6 rounded-2xl">
+      <h3 class="text-cyan-300 font-bold">Exterior Wash</h3>
+      <p class="text-gray-300">Foam wash, tire shine, gloss finish</p>
+      <p class="font-bold mt-2">$25 - $40</p>
+    </div>
+    <div class="bg-white/5 border border-white/10 p-6 rounded-2xl">
+      <h3 class="text-cyan-300 font-bold">Interior Detail</h3>
+      <p class="text-gray-300">Deep clean, steam, stain removal</p>
+      <p class="font-bold mt-2">$60 - $120</p>
+    </div>
+    <div class="bg-white/5 border border-white/10 p-6 rounded-2xl">
+      <h3 class="text-cyan-300 font-bold">Full Detail</h3>
+      <p class="text-gray-300">Full interior + exterior restoration</p>
+      <p class="font-bold mt-2">$120 - $200</p>
+    </div>
+  </section>
+
+  <!-- GOOGLE MAPS SECTION -->
+  <section id="map" class="py-20 text-center px-6">
+    <h2 class="text-3xl font-bold text-cyan-300">Service Area</h2>
+    <p class="text-gray-300 mt-2">We come to you across the Inland Empire</p>
+
+    <div class="mt-6 max-w-4xl mx-auto rounded-xl overflow-hidden border border-white/10">
+      <iframe
+        src="https://www.google.com/maps?q=Moreno+Valley+CA&output=embed"
+        width="100%"
+        height="350"
+        style="border:0;"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="mt-6 text-gray-400 text-sm">
+      Serving: Moreno Valley • Riverside • Perris • Corona • San Bernardino • Inland Empire
+    </div>
+  </section>
+
+  <section id="gallery" class="py-20 text-center">
+    <h2 class="text-3xl font-bold text-cyan-300">Before / After Results</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-6 px-6 max-w-5xl mx-auto">
+      <img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=1000&q=80" class="rounded-xl" />
+      <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1000&q=80" class="rounded-xl" />
+    </div>
+  </section>
+
+  <section id="book" class="py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold text-cyan-300">Book a Detail</h2>
+    <form onsubmit="sendWhatsApp(event)" class="max-w-xl mx-auto mt-6 space-y-4">
+      <input id="name" placeholder="Name" class="w-full p-3 rounded bg-white/10" />
+      <input id="phone" placeholder="Phone" class="w-full p-3 rounded bg-white/10" />
+      <select id="service" class="w-full p-3 rounded bg-white/10">
+        <option>Exterior Wash</option>
+        <option>Interior Detail</option>
+        <option>Full Detail</option>
+      </select>
+      <button class="w-full bg-cyan-400 text-black py-3 rounded font-bold">Send Booking</button>
+    </form>
+  </section>
+
+  <section id="contact" class="py-20 text-center">
+    <h2 class="text-3xl font-bold text-cyan-300">Contact</h2>
+    <p class="text-gray-300 mt-4">Text or call anytime</p>
+    <p class="font-bold mt-2">(555) 555-5555</p>
+  </section>
+
+  <footer class="text-center p-6 text-gray-400 border-t border-white/10">
+    Medina Detailing • Moreno Valley, CA • Cesar & Diego
+  </footer>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let i = 0;
+    function rotate() {
+      slides.forEach((s, idx) => s.style.opacity = idx === i ? '1' : '0');
+      i = (i + 1) % slides.length;
+    }
+    rotate(); setInterval(rotate, 4000);
+
+    function sendWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const service = document.getElementById('service').value;
+      const msg = `New booking:%0AName: ${name}%0APhone: ${phone}%0AService: ${service}`;
+      window.open(`https://wa.me/15555555555?text=${msg}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
